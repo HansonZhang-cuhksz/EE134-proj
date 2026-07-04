@@ -1,0 +1,340 @@
+cell parameter:
+
+/general parameters
+widthY:	1 cm	width of y-block
+blockOffset:	0 cm	offset of y-block
+initialvaluesfromfile:	false
+initialgridfromfile:	false
+/end of general parameters
+
+/layer
+name:	vacuum/air
+width:	1E-6 cm	layer thickness
+incoherent:	false	incoherent calculation
+n:	1 	optical coefficient n
+k:	0 	optical coefficient k
+/end of layer
+
+
+/frontcontact
+name:	Front contact boundary
+BandBending:	Flat-band
+ref:	0 	constant reflection
+abs:	0 	constant absorption
+int_ref:	0 	constant internal reflection
+/end of frontcontact
+
+/interface
+interfacename:	Flatband Schottky front interface
+numeric-model:	0	MS-Schottky-Contact
+/modelparameters
+model-name:	MS-Schottky-Contact
+sn:	10000000 cm/s	electron surface recombination velocity
+sp:	10000000 cm/s	hole surface recombination velocity
+tunneling_schott:	0 	toggle
+Meffn:	0.98 	Effective electron mass
+Meffp:	0.49 	Effective hole mass
+tunneling_insul:	0 	toggle
+transp_WKB:	0 	toggle
+chi_insul:	1 eV	Electron affinity of insulator
+eg_insul:	9 eV	Insulator band gap energy
+d_insul:	1E-7 cm	Insultor layer thickness
+me_insul:	0.6 	Electron effective mass in insulator
+mh_insul:	0.2 	Hole effective mass in insulator
+dk_insul:	3.9 	Dielectric constant in insulator
+dph_insul:	0 	Pin holes density through the insulator
+me_sc:	1.09 	Electron effective mass in semiconductor
+mh_sc:	1 	Hole effective mass in semiconductor
+/end of modelparameters
+Qif:	0 cm^-3	Interface Charge
+
+no defects
+/end of interface
+
+/layer
+name:	(n)c-Si
+numeric-model:	1	cSi
+/modelparameters
+model-name:	cSi
+auger_onoff:	true
+CCS_onoff:	false
+SRH_onoff:	true
+Hurkx_onoff:	false
+bandgapNarrowing_onoff:	true
+mobilities_onoff:	true
+IntrinsicCarrierConcentrationAt200K:	47000
+IntrinsicCarrierConcentrationAt300K:	10000000000
+IntrinsicCarrierConcentrationAt400K:	5600000000000
+MassDensity:	2.328
+DielectricConstant:	11.9
+NcNvRatio:	1.06
+RadiativeBandToBandRecombination:	9.5E-15
+xd_cSiNa:	0
+xd_cSiNd:	0
+AUGERRecombinationType:	Richter
+rae_cSi:	2.8E-31 cm^6/s	auger electron recombination coefficient
+rah_cSi:	9.9E-32 cm^6/s	auger hole recombination coefficient
+ra_hi:	1.66E-30 cm^6/s	auger high injection recombination coefficient
+TalphaN:	-0.5 	capture temperature exponent electrons
+TalphaP:	-0.5 	capture temperature exponent holes
+NalphaN:	-0.4 	capture doping exponent electrons
+NalphaP:	-0.4 	capture doping exponent holes
+NonsetN:	1E15 cm^-3	capture doping onset electrons
+NonsetP:	1E15 cm^-3	capture doping onset holes
+ve_cSi:	10000000 cm/s	electron thermal velocity at 300K
+vh_cSi:	10000000 cm/s	hole thermal velocity at 300K
+cn0:	1E-14 cm^2	initial electron thermal cross section
+cp0:	1E-14 cm^2	initial hole thermal cross section
+slopeN:	0.014 eV	slope of bandgap narrowing electrons
+slopeP:	0.014 eV	slope of bandgap narrowing holes
+onsetN:	1.4E17 cm^-3	onset of bandgap narrowing electrons
+onsetP:	1.4E17 cm^-3	onset of bandgap narrowing holes
+Eg:	1.124 eV	bandgap
+chi:	4.05 eV	electron affinity
+NcNvRatio:	1.06 	Nc / Nv Ratio (Kappa)
+ni:	10000000000 	Intrinsic Carrier Concentration
+meMinMajor:	60 cm^2/Vs	minimum effective electron mobility for majority carriers
+mhMinMajor:	37.4 cm^2/Vs	minimum effective hole mobility for majority carriers
+NeMajor:	9.64E16 cm^-3	mobility reference electron doping concentration for majority carriers
+NhMajor:	2.82E17 cm^-3	mobility reference hole doping concentration for majority carriers
+alphaeMajor:	0.664 	mobility electron doping exponent for majority carriers
+alphahMajor:	0.642 	mobility hole doping exponent for majority carriers
+meMinMinor:	160 cm^2/Vs	minimum effective electron mobility for minority carriers
+mhMinMinor:	155 cm^2/Vs	minimum effective hole mobility for minority carriers
+NeMinor:	5.6E16 cm^-3	mobility reference electron doping concentration for minority carriers
+NhMinor:	1E17 cm^-3	mobility reference hole doping concentration for minority carriers
+alphaeMinor:	0.647 	mobility electron doping exponent for minority carriers
+alphahMinor:	0.9 	mobility hole doping exponent for minority carriers
+beta1e:	-0.57 	mobility temperature exponent electrons beta 1
+beta1h:	-0.57 	mobility temperature exponent holes beta 1
+beta2e:	-2.33 	mobility temperature exponent electrons beta 2
+beta2h:	-2.23 	mobility temperature exponent holes beta 2
+beta3e:	2.4 	mobility temperature exponent electrons beta 3
+beta3h:	2.4 	mobility temperature exponent holes beta 3
+beta4e:	-0.146 	mobility temperature exponent electrons beta 4
+beta4h:	-0.146 	mobility temperature exponent holes beta 4
+veMax:	10000000 cm/s	maximum electron thermal velocity
+vhMax:	10000000 cm/s	maximum hole thermal velocity
+meMax:	1417 cm^2/Vs	maximum effective electron mobility
+mhMax:	470 cm^2/Vs	maximum effective hole mobility
+/end of modelparameters
+
+functional_dependance:	Constant
+xd_dk:	1E99
+xd_chi:	1E99
+xd_Eg:	1E99
+xd_Egopt:	1E99
+xd_Nc:	1E99
+xd_Nv:	1E99
+xd_me:	1E99
+xd_mh:	1E99
+xd_Na:	1E99
+xd_Nd:	1E99
+xd_ve:	1E99
+xd_vh:	1E99
+xd_rho:	1E99
+xd_rae:	1E99
+xd_rah:	1E99
+xd_rbb:	1E99
+decr_type:	rightside
+xD:	INF
+width:	0.0001 cm	layer thickness
+dk:	11.9 	dielectric constant
+Egopt:	1.124 eV	optical bandgap
+Nc:	2.843E19 cm^-3	effective conduction band density
+Nv:	2.682E19 cm^-3	effective valence band density
+Na:	0 cm^-3	doping concentration acceptors
+Nd:	1E16 cm^-3	doping concentration donators
+rho:	2.328 g*cm^-3	layer density
+rbb:	9.5E-15 cm^3/s	band to band recombination coefficient
+nk-file:	cSi.nk	lambda[nm],n[-],k[-]
+incoherent:	false	incoherent calculation
+
+/defect
+name:	Defect_1
+text:	neutral defect at intrinsic energy
+type:	single
+charge:	neutral
+hurkx:	off
+cno:	0 cm^2	electron optical cross section
+cpo:	0 cm^2	hole optical cross section
+Ntr:	100000000000000 cm^-3	trap density
+E:	0.561247 eV	characteristic energy
+Ntr specific:	100000000000000 cm^-3/eV	specific trap density
+Taun:	1E-7 s	mean electron lifetime
+Taup:	1E-7 s	mean hole lifetime
+Ln:	0.00169169127743868 cm	mean electron diffusion length
+Lp:	0.00104770084580541 cm	mean hole diffusion length
+/end of defect
+/end of layer
+
+/interface
+interfacename:	No Interface
+numeric-model:	0	No Interface
+Qif:	0 cm^-3	Interface Charge
+
+no defects
+/end of interface
+
+/layer
+name:	(p)c-Si
+numeric-model:	1	cSi
+/modelparameters
+model-name:	cSi
+auger_onoff:	true
+CCS_onoff:	false
+SRH_onoff:	true
+Hurkx_onoff:	false
+bandgapNarrowing_onoff:	true
+mobilities_onoff:	true
+IntrinsicCarrierConcentrationAt200K:	47000
+IntrinsicCarrierConcentrationAt300K:	10000000000
+IntrinsicCarrierConcentrationAt400K:	5600000000000
+MassDensity:	2.328
+DielectricConstant:	11.9
+NcNvRatio:	1.06
+RadiativeBandToBandRecombination:	9.5E-15
+xd_cSiNa:	0
+xd_cSiNd:	0
+AUGERRecombinationType:	Richter
+rae_cSi:	2.8E-31 cm^6/s	auger electron recombination coefficient
+rah_cSi:	9.9E-32 cm^6/s	auger hole recombination coefficient
+ra_hi:	1.66E-30 cm^6/s	auger high injection recombination coefficient
+TalphaN:	-0.5 	capture temperature exponent electrons
+TalphaP:	-0.5 	capture temperature exponent holes
+NalphaN:	-0.4 	capture doping exponent electrons
+NalphaP:	-0.4 	capture doping exponent holes
+NonsetN:	1E15 cm^-3	capture doping onset electrons
+NonsetP:	1E15 cm^-3	capture doping onset holes
+ve_cSi:	10000000 cm/s	electron thermal velocity at 300K
+vh_cSi:	10000000 cm/s	hole thermal velocity at 300K
+cn0:	1E-14 cm^2	initial electron thermal cross section
+cp0:	1E-14 cm^2	initial hole thermal cross section
+slopeN:	0.014 eV	slope of bandgap narrowing electrons
+slopeP:	0.014 eV	slope of bandgap narrowing holes
+onsetN:	1.4E17 cm^-3	onset of bandgap narrowing electrons
+onsetP:	1.4E17 cm^-3	onset of bandgap narrowing holes
+Eg:	1.124 eV	bandgap
+chi:	4.05 eV	electron affinity
+NcNvRatio:	1.06 	Nc / Nv Ratio (Kappa)
+ni:	10000000000 	Intrinsic Carrier Concentration
+meMinMajor:	60 cm^2/Vs	minimum effective electron mobility for majority carriers
+mhMinMajor:	37.4 cm^2/Vs	minimum effective hole mobility for majority carriers
+NeMajor:	9.64E16 cm^-3	mobility reference electron doping concentration for majority carriers
+NhMajor:	2.82E17 cm^-3	mobility reference hole doping concentration for majority carriers
+alphaeMajor:	0.664 	mobility electron doping exponent for majority carriers
+alphahMajor:	0.642 	mobility hole doping exponent for majority carriers
+meMinMinor:	160 cm^2/Vs	minimum effective electron mobility for minority carriers
+mhMinMinor:	155 cm^2/Vs	minimum effective hole mobility for minority carriers
+NeMinor:	5.6E16 cm^-3	mobility reference electron doping concentration for minority carriers
+NhMinor:	1E17 cm^-3	mobility reference hole doping concentration for minority carriers
+alphaeMinor:	0.647 	mobility electron doping exponent for minority carriers
+alphahMinor:	0.9 	mobility hole doping exponent for minority carriers
+beta1e:	-0.57 	mobility temperature exponent electrons beta 1
+beta1h:	-0.57 	mobility temperature exponent holes beta 1
+beta2e:	-2.33 	mobility temperature exponent electrons beta 2
+beta2h:	-2.23 	mobility temperature exponent holes beta 2
+beta3e:	2.4 	mobility temperature exponent electrons beta 3
+beta3h:	2.4 	mobility temperature exponent holes beta 3
+beta4e:	-0.146 	mobility temperature exponent electrons beta 4
+beta4h:	-0.146 	mobility temperature exponent holes beta 4
+veMax:	10000000 cm/s	maximum electron thermal velocity
+vhMax:	10000000 cm/s	maximum hole thermal velocity
+meMax:	1417 cm^2/Vs	maximum effective electron mobility
+mhMax:	470 cm^2/Vs	maximum effective hole mobility
+/end of modelparameters
+
+functional_dependance:	Constant
+xd_dk:	1E99
+xd_chi:	1E99
+xd_Eg:	1E99
+xd_Egopt:	1E99
+xd_Nc:	1E99
+xd_Nv:	1E99
+xd_me:	1E99
+xd_mh:	1E99
+xd_Na:	1E99
+xd_Nd:	1E99
+xd_ve:	1E99
+xd_vh:	1E99
+xd_rho:	1E99
+xd_rae:	1E99
+xd_rah:	1E99
+xd_rbb:	1E99
+decr_type:	rightside
+xD:	INF
+width:	0.0001 cm	layer thickness
+dk:	11.9 	dielectric constant
+Egopt:	1.124 eV	optical bandgap
+Nc:	2.843E19 cm^-3	effective conduction band density
+Nv:	2.682E19 cm^-3	effective valence band density
+Na:	1E16 cm^-3	doping concentration acceptors
+Nd:	0 cm^-3	doping concentration donators
+rho:	2.328 g*cm^-3	layer density
+rbb:	9.5E-15 cm^3/s	band to band recombination coefficient
+nk-file:	cSi.nk	lambda[nm],n[-],k[-]
+incoherent:	false	incoherent calculation
+
+/defect
+name:	Defect_1
+text:	neutral defect at intrinsic energy
+type:	single
+charge:	neutral
+hurkx:	off
+cno:	0 cm^2	electron optical cross section
+cpo:	0 cm^2	hole optical cross section
+Ntr:	100000000000000 cm^-3	trap density
+E:	0.561247 eV	characteristic energy
+Ntr specific:	100000000000000 cm^-3/eV	specific trap density
+Taun:	1E-7 s	mean electron lifetime
+Taup:	1E-7 s	mean hole lifetime
+Ln:	0.00173916277204033 cm	mean electron diffusion length
+Lp:	0.00106021041767304 cm	mean hole diffusion length
+/end of defect
+/end of layer
+
+/interfacebackside
+interfacename:	Flatband Schottky back interface
+numeric-model:	0	MS-Schottky-Contact
+/modelparameters
+model-name:	MS-Schottky-Contact
+sn:	10000000 cm/s	electron surface recombination velocity
+sp:	10000000 cm/s	hole surface recombination velocity
+tunneling_schott:	0 	toggle
+Meffn:	0.98 	Effective electron mass
+Meffp:	0.49 	Effective hole mass
+tunneling_insul:	0 	toggle
+transp_WKB:	0 	toggle
+chi_insul:	1 eV	Electron affinity of insulator
+eg_insul:	9 eV	Insulator band gap energy
+d_insul:	1E-7 cm	Insultor layer thickness
+me_insul:	0.6 	Electron effective mass in insulator
+mh_insul:	0.2 	Hole effective mass in insulator
+dk_insul:	3.9 	Dielectric constant in insulator
+dph_insul:	0 	Pin holes density through the insulator
+me_sc:	1.09 	Electron effective mass in semiconductor
+mh_sc:	1 	Hole effective mass in semiconductor
+/end of modelparameters
+Qif:	0 cm^-3	Interface Charge
+
+no defects
+/end of interface
+
+/backcontact
+name:	Back contact boundary
+BandBending:	Flat-band
+ref:	0 	constant reflection
+abs:	0 	constant absorption
+int_ref:	0 	constant internal reflection
+/end of backcontact
+
+/layer
+name:	vacuum/air
+width:	1E-6 cm	layer thickness
+incoherent:	false	incoherent calculation
+n:	1 	optical coefficient n
+k:	0 	optical coefficient k
+/end of layer
+
+
+/end of all layers

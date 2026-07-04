@@ -1,0 +1,293 @@
+cell parameter:
+
+/general parameters
+MISf:	0 Ohm*cm^2	fraqtion
+initialvaluesfromfile:	false
+initialgridfromfile:	false
+/end of general parameters
+
+/layer
+name:	vacuum/air
+width:	1E-6 cm	layer thickness
+incoherent:	false	incoherent calculation
+n:	1 	optical coefficient n
+k:	0 	optical coefficient k
+/end of layer
+
+
+/frontcontact
+name:	Front contact boundary
+BandBending:	Flat-band
+ref:	0 	constant reflection
+abs:	0 	constant absorption
+int_ref:	0 	constant internal reflection
+/end of frontcontact
+
+/interface
+interfacename:	Flatband Schottky front interface
+numeric-model:	0	MS-Schottky-Contact
+/modelparameters
+model-name:	MS-Schottky-Contact
+sn:	50000 cm/s	electron surface recombination velocity
+sp:	50000 cm/s	hole surface recombination velocity
+tunneling_schott:	0 	toggle
+Meffn:	0.98 	Effective electron mass
+Meffp:	0.49 	Effective hole mass
+tunneling_insul:	0 	toggle
+transp_WKB:	0 	toggle
+chi_insul:	1 eV	Electron affinity of insulator
+eg_insul:	9 eV	Insulator band gap energy
+d_insul:	1E-7 cm	Insultor layer thickness
+me_insul:	0.6 	Electron effective mass in insulator
+mh_insul:	0.2 	Hole effective mass in insulator
+dk_insul:	3.9 	Dielectric constant in insulator
+dph_insul:	0 	Pin holes density through the insulator
+me_sc:	1.09 	Electron effective mass in semiconductor
+mh_sc:	1 	Hole effective mass in semiconductor
+/end of modelparameters
+Qif:	0 cm^-3	Interface Charge
+
+no defects
+/end of interface
+
+/layer
+name:	n
+numeric-model:	0	standard
+functional_dependance:	Constant
+xd_dk:	1E99
+xd_chi:	1E99
+xd_Eg:	1E99
+xd_Egopt:	1E99
+xd_Nc:	1E99
+xd_Nv:	1E99
+xd_me:	1E99
+xd_mh:	1E99
+xd_Na:	1E99
+xd_Nd:	1E99
+xd_ve:	1E99
+xd_vh:	1E99
+xd_rho:	1E99
+xd_rae:	1E99
+xd_rah:	1E99
+xd_rbb:	1E99
+decr_type:	rightside
+xD:	0.191570881226054
+width:	0.0016 cm	layer thickness
+dk:	12.9 	dielectric constant
+chi:	4.07 eV	electron affinity
+Eg:	1.42 eV	bandgap
+Egopt:	1.42 eV	optical bandgap
+Nc:	4.7E17 cm^-3	effective conduction band density
+Nv:	7E18 cm^-3	effective valence band density
+me:	34470 cm^2/Vs	effective electron mobility
+mh:	185 cm^2/Vs	effective hole mobility
+Na:	0 cm^-3	doping concentration acceptors
+Nd:	4E17 cm^-3	doping concentration donators
+ve:	44000000 cm/s	electron thermal velocity
+vh:	18000000 cm/s	hole thermal velocity
+rho:	5.32 g*cm^-3	layer density
+rae:	4.2E-30 cm^6/s	auger electron recombination coefficient
+rah:	1E-30 cm^6/s	auger hole recombination coefficient
+rbb:	2E-10 cm^3/s	band to band recombination coefficient
+nk-file:	GaAs.nk	lambda[nm],n[-],k[-]
+incoherent:	false	incoherent calculation
+/end of layer
+
+/interface
+interfacename:	No Interface
+numeric-model:	0	No Interface
+Qif:	0 cm^-3	Interface Charge
+
+no defects
+/end of interface
+
+/layer
+name:	i
+numeric-model:	0	standard
+functional_dependance:	Constant
+xd_dk:	1E99
+xd_chi:	1E99
+xd_Eg:	1E99
+xd_Egopt:	1E99
+xd_Nc:	1E99
+xd_Nv:	1E99
+xd_me:	1E99
+xd_mh:	1E99
+xd_Na:	1E99
+xd_Nd:	1E99
+xd_ve:	1E99
+xd_vh:	1E99
+xd_rho:	1E99
+xd_rae:	1E99
+xd_rah:	1E99
+xd_rbb:	1E99
+decr_type:	rightside
+xD:	1E99
+width:	0.0001 cm	layer thickness
+dk:	12.9 	dielectric constant
+chi:	4.07 eV	electron affinity
+Eg:	1.42 eV	bandgap
+Egopt:	1.42 eV	optical bandgap
+Nc:	4.7E17 cm^-3	effective conduction band density
+Nv:	7E18 cm^-3	effective valence band density
+me:	8500 cm^2/Vs	effective electron mobility
+mh:	400 cm^2/Vs	effective hole mobility
+Na:	0 cm^-3	doping concentration acceptors
+Nd:	0 cm^-3	doping concentration donators
+ve:	44000000 cm/s	electron thermal velocity
+vh:	18000000 cm/s	hole thermal velocity
+rho:	5.32 g*cm^-3	layer density
+rae:	4.2E-30 cm^6/s	auger electron recombination coefficient
+rah:	1E-30 cm^6/s	auger hole recombination coefficient
+rbb:	2E-10 cm^3/s	band to band recombination coefficient
+nk-file:	GaAs.nk	lambda[nm],n[-],k[-]
+incoherent:	false	incoherent calculation
+/end of layer
+
+/interface
+interfacename:	No Interface
+numeric-model:	0	No Interface
+Qif:	0 cm^-3	Interface Charge
+
+no defects
+/end of interface
+
+/layer
+name:	p
+numeric-model:	0	standard
+functional_dependance:	Constant
+xd_dk:	1E99
+xd_chi:	1E99
+xd_Eg:	1E99
+xd_Egopt:	1E99
+xd_Nc:	1E99
+xd_Nv:	1E99
+xd_me:	1E99
+xd_mh:	1E99
+xd_Na:	1E99
+xd_Nd:	1E99
+xd_ve:	1E99
+xd_vh:	1E99
+xd_rho:	1E99
+xd_rae:	1E99
+xd_rah:	1E99
+xd_rbb:	1E99
+decr_type:	rightside
+xD:	0.191570881226054
+width:	2E-5 cm	layer thickness
+dk:	12.9 	dielectric constant
+chi:	4.07 eV	electron affinity
+Eg:	1.42 eV	bandgap
+Egopt:	1.42 eV	optical bandgap
+Nc:	4.7E17 cm^-3	effective conduction band density
+Nv:	7E18 cm^-3	effective valence band density
+me:	485 cm^2/Vs	effective electron mobility
+mh:	35 cm^2/Vs	effective hole mobility
+Na:	1E15 cm^-3	doping concentration acceptors
+Nd:	0 cm^-3	doping concentration donators
+ve:	44000000 cm/s	electron thermal velocity
+vh:	18000000 cm/s	hole thermal velocity
+rho:	5.32 g*cm^-3	layer density
+rae:	4.2E-30 cm^6/s	auger electron recombination coefficient
+rah:	1E-30 cm^6/s	auger hole recombination coefficient
+rbb:	2E-10 cm^3/s	band to band recombination coefficient
+nk-file:	GaAs.nk	lambda[nm],n[-],k[-]
+incoherent:	false	incoherent calculation
+/end of layer
+
+/interface
+interfacename:	No Interface
+numeric-model:	0	No Interface
+Qif:	0 cm^-3	Interface Charge
+
+no defects
+/end of interface
+
+/layer
+name:	AlGaAs Window
+numeric-model:	0	standard
+functional_dependance:	Constant
+xd_dk:	1E99
+xd_chi:	1E99
+xd_Eg:	1E99
+xd_Egopt:	1E99
+xd_Nc:	1E99
+xd_Nv:	1E99
+xd_me:	1E99
+xd_mh:	1E99
+xd_Na:	1E99
+xd_Nd:	1E99
+xd_ve:	1E99
+xd_vh:	1E99
+xd_rho:	1E99
+xd_rae:	1E99
+xd_rah:	1E99
+xd_rbb:	1E99
+decr_type:	rightside
+xD:	1E99
+width:	2E-6 cm	layer thickness
+dk:	10.63 	dielectric constant
+chi:	3.53 eV	electron affinity
+Eg:	2.09 eV	bandgap
+Egopt:	2.09 eV	optical bandgap
+Nc:	1.7E19 cm^-3	effective conduction band density
+Nv:	1.19E19 cm^-3	effective valence band density
+me:	2000 cm^2/Vs	effective electron mobility
+mh:	50 cm^2/Vs	effective hole mobility
+Na:	2E18 cm^-3	doping concentration acceptors
+Nd:	0 cm^-3	doping concentration donators
+ve:	13600000 cm/s	electron thermal velocity
+vh:	13900000 cm/s	hole thermal velocity
+rho:	4.07 g*cm^-3	layer density
+rae:	0 cm^6/s	auger electron recombination coefficient
+rah:	0 cm^6/s	auger hole recombination coefficient
+rbb:	1E-10 cm^3/s	band to band recombination coefficient
+nk-file:	GaAs.nk	lambda[nm],n[-],k[-]
+incoherent:	false	incoherent calculation
+/end of layer
+
+/interfacebackside
+interfacename:	Flatband Schottky back interface
+numeric-model:	0	MS-Schottky-Contact
+/modelparameters
+model-name:	MS-Schottky-Contact
+sn:	1000000 cm/s	electron surface recombination velocity
+sp:	1000000 cm/s	hole surface recombination velocity
+tunneling_schott:	0 	toggle
+Meffn:	0.98 	Effective electron mass
+Meffp:	0.49 	Effective hole mass
+tunneling_insul:	0 	toggle
+transp_WKB:	0 	toggle
+chi_insul:	1 eV	Electron affinity of insulator
+eg_insul:	9 eV	Insulator band gap energy
+d_insul:	1E-7 cm	Insultor layer thickness
+me_insul:	0.6 	Electron effective mass in insulator
+mh_insul:	0.2 	Hole effective mass in insulator
+dk_insul:	3.9 	Dielectric constant in insulator
+dph_insul:	0 	Pin holes density through the insulator
+me_sc:	1.09 	Electron effective mass in semiconductor
+mh_sc:	1 	Hole effective mass in semiconductor
+/end of modelparameters
+Qif:	0 cm^-3	Interface Charge
+
+no defects
+/end of interface
+
+/backcontact
+name:	Back contact boundary
+BandBending:	Flat-band
+ref:	0 	constant reflection
+abs:	0 	constant absorption
+int_ref:	0 	constant internal reflection
+/end of backcontact
+
+/layer
+name:	vacuum/air
+width:	1E-6 cm	layer thickness
+incoherent:	false	incoherent calculation
+n:	1 	optical coefficient n
+k:	0 	optical coefficient k
+/end of layer
+
+
+/end of all layers
